@@ -98,6 +98,8 @@
 ;; ---------------------------
 ;; Use tab to do both completetion and indent
 (setq tab-always-indent 'complete)
+;; Disable warnings
+(setq warning-minimum-level :emergency)
 ;; ---------------------------
 
 (provide 'init-local)
